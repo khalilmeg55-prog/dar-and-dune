@@ -1,0 +1,196 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                           String    @id @default(cuid())
+  email                        String    @unique
+  passwordHash                 String
+  name                         String
+  role                         String    @default("CUSTOMER")
+  city                         String?
+  phone                        String?
+  storeName                    String?
+  storeSlug                    String?   @unique
+  storeDescription             String?
+  resetTokenHash               String?
+  resetTokenExpiry             DateTime?
+  emailVerified                Boolean   @default(false)
+  verifyTokenHash              String?
+  verifyTokenExpiry            DateTime?
+  stripeAccountId              String?   @unique
+  stripeOnboarded              Boolean   @default(false)
+  charipayWalletId             String?
+  charipaySubMerchantReference String?
+  createdAt                    DateTime  @default(now())
+  products                     Product[]
+  orders                       Order[]
+  payouts                      Payout[]
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  nameFr   String
+  nameEn   String
+  nameAr   String
+  position Int       @default(0)
+  products Product[]
+}
+
+model Product {
+  id            String         @id @default(cuid())
+  slug          String         @unique
+  title         String
+  titleEn       String?
+  titleAr       String?
+  description   String
+  descriptionEn String?
+  descriptionAr String?
+  priceCents    Int
+  stock         Int            @default(1)
+  city          String
+  active        Boolean        @default(true)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  artisanId     String
+  categoryId    String
+  artisan       User           @relation(fields: [artisanId], references: [id], onDelete: Cascade)
+  category      Category       @relation(fields: [categoryId], references: [id])
+  images        ProductImage[]
+  orderItems    OrderItem[]
+
+  @@index([categoryId])
+  @@index([artisanId])
+}
+
+model ProductImage {
+  id        String  @id @default(cuid())
+  url       String
+  position  Int     @default(0)
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model ShippingZone {
+  id        String @id @default(cuid())
+  code      String @unique
+  nameFr    String
+  nameEn    String
+  nameAr    String
+  countries String
+  feeCents  Int
+  etaMin    Int
+  etaMax    Int
+  position  Int    @default(0)
+}
+
+model Order {
+  id                    String      @id @default(cuid())
+  email                 String
+  fullName              String
+  phone                 String
+  address               String
+  city                  String
+  postalCode            String?
+  country               String
+  locale                String      @default("fr")
+  subtotalCents         Int
+  shippingCents         Int
+  totalCents            Int
+  status                String      @default("PENDING")
+  paymentProvider       String?
+  stripeSessionId       String?
+  charipaySessionId     String?     @unique
+  paypalOrderId         String?     @unique
+  paypalCaptureId       String?     @unique
+  paymentAmountMadCents Int?
+  exchangeRate          Float?
+  trackingNumber        String?
+  trackingUrl           String?
+  carrier               String?
+  paidAt                DateTime?
+  shippedAt             DateTime?
+  deliveredAt           DateTime?
+  trackingSyncedAt      DateTime?
+  createdAt             DateTime    @default(now())
+  userId                String?
+  user                  User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  items                 OrderItem[]
+  payouts               Payout[]
+  events                OrderEvent[]
+
+  @@index([status])
+  @@index([userId])
+}
+
+model OrderEvent {
+  id          String   @id @default(cuid())
+  orderId     String
+  order       Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  code        String   @default("UPDATE")
+  label       String?
+  location    String?
+  description String?
+  happenedAt  DateTime @default(now())
+  source      String   @default("ADMIN")
+  createdAt   DateTime @default(now())
+
+  @@index([orderId, happenedAt])
+}
+
+model OrderItem {
+  id              String   @id @default(cuid())
+  orderId         String
+  order           Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId       String?
+  product         Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  artisanId       String
+  title           String
+  image           String?
+  unitPriceCents  Int
+  artisanNetCents Int
+  quantity        Int
+
+  @@index([orderId])
+  @@index([artisanId])
+}
+
+model Payout {
+  id               String   @id @default(cuid())
+  orderId          String
+  order            Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  artisanId        String
+  artisan          User     @relation(fields: [artisanId], references: [id], onDelete: Cascade)
+  amountCents      Int
+  status           String   @default("PENDING")
+  provider         String   @default("STRIPE")
+  stripeTransferId String?  @unique
+  reference        String?
+  error            String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@unique([orderId, artisanId])
+  @@index([artisanId])
+}
+
+model WebhookEvent {
+  id        String   @id @default(cuid())
+  provider  String
+  eventId   String
+  eventType String?
+  orderId   String?
+  createdAt DateTime @default(now())
+
+  @@unique([provider, eventId])
+  @@index([orderId])
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  
+  <defs>
+    <pattern id="zellige" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#A24D2B" stroke-opacity="0.10" stroke-width="2">
+        <rect x="26" y="26" width="28" height="28" transform="rotate(45 40 40)"/>
+        <rect x="26" y="26" width="28" height="28"/>
+      </g>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#A24D2B" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#F3E7D6"/>
+  <rect width="800" height="800" fill="url(#zellige)"/>
+  <path d="M188 664 L188 332 A212 212 0 0 1 612 332 L612 664 Z" fill="#FAF2E6" stroke="#A24D2B" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M204 664 L204 336 A196 196 0 0 1 596 336 L596 664 Z" fill="none" stroke="#A24D2B" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <path d="M188 664 L612 664" stroke="#A24D2B" stroke-opacity="0.35" stroke-width="3"/>
+  <g><ellipse cx="400" cy="606" rx="170" ry="18" fill="#A24D2B" opacity="0.12"/>
+    <ellipse cx="400" cy="580" rx="160" ry="26" fill="#A24D2B" opacity="0.18"/>
+    <path d="M270 560 Q400 606 530 560 L512 540 Q400 578 288 540 Z" fill="#8F3F22"/>
+    <ellipse cx="400" cy="548" rx="130" ry="20" fill="#C1663C"/>
+    <path d="M318 536 Q330 430 400 366 Q470 430 482 536 Q400 566 318 536 Z" fill="#B4552F"/>
+    <path d="M318 536 Q330 430 400 366 L400 552 Q352 548 318 536 Z" fill="#C56A42" opacity="0.55"/>
+    <path d="M344 500 Q400 524 456 500 M362 450 Q400 468 438 450" stroke="#EDD3AE" stroke-width="3" fill="none" opacity="0.8"/>
+    <g fill="#EDD3AE" opacity="0.85">
+      <circle cx="400" cy="420" r="5"/><circle cx="372" cy="460" r="4"/><circle cx="428" cy="460" r="4"/>
+    </g>
+    <rect x="392" y="346" width="16" height="26" rx="6" fill="#8F3F22"/>
+    <circle cx="400" cy="338" r="17" fill="#A24D2B"/>
+    <circle cx="400" cy="338" r="8" fill="#8F3F22"/>
+    <g stroke="#C9A26B" stroke-width="3" fill="none" opacity="0.7">
+      <path d="M352 330 c-14 -24 10 -34 0 -58"/>
+      <path d="M400 316 c-14 -24 10 -34 0 -58"/>
+      <path d="M448 330 c-14 -24 10 -34 0 -58"/>
+    </g></g>
+  <g transform="translate(400 726)" fill="#A24D2B" fill-opacity="0.55">
+    <path d="M0 -10 L2.9 -2.9 L10 0 L2.9 2.9 L0 10 L-2.9 2.9 L-10 0 L-2.9 -2.9 Z"/>
+  </g>
+</svg>

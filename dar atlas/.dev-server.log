@@ -1,0 +1,10 @@
+
+> dar-and-dune@1.0.0 start
+> next start -p 14000
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:14000
+   - Network:      http://10.50.61.18:14000
+
+ ✓ Starting...
+ ✓ Ready in 2.5s

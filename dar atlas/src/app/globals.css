@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-sand-50 text-ink antialiased;
+  font-feature-settings: 'liga' 1, 'kern' 1;
+}
+
+::selection {
+  @apply bg-clay-100 text-clay-700;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply btn bg-clay-500 text-white hover:bg-clay-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500;
+  }
+
+  .btn-outline {
+    @apply btn border border-ink/15 bg-white/60 text-ink hover:border-ink/35 hover:bg-white;
+  }
+
+  .btn-dark {
+    @apply btn bg-ink text-sand-50 hover:bg-ink-soft;
+  }
+
+  .btn-sm {
+    @apply px-4 py-2 text-xs;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-muted/50 focus:border-clay-500 focus:outline-none focus:ring-2 focus:ring-clay-500/20;
+  }
+
+  .label {
+    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-soft;
+  }
+
+  .card {
+    @apply rounded-2xl border border-ink/10 bg-white shadow-card;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.28em] text-gold-600;
+  }
+
+  .prose-muted {
+    @apply text-sm leading-relaxed text-ink-soft;
+  }
+
+  .divider-star {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path d='M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23C1902F'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+
+.zellige-bg {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'><g fill='none' stroke='%232B1809' stroke-opacity='0.055' stroke-width='1.4'><rect x='18' y='18' width='20' height='20'/><rect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/></g></svg>");
+}
+
+.zellige-light {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'><g fill='none' stroke='%23F3E8D7' stroke-opacity='0.10' stroke-width='1.4'><rect x='18' y='18' width='20' height='20'/><rect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/></g></svg>");
+}
+
+.arch-frame {
+  border-radius: 999px 999px 28px 28px;
+}

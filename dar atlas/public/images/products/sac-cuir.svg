@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  
+  <defs>
+    <pattern id="zellige" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#7C4C22" stroke-opacity="0.10" stroke-width="2">
+        <rect x="26" y="26" width="28" height="28" transform="rotate(45 40 40)"/>
+        <rect x="26" y="26" width="28" height="28"/>
+      </g>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7C4C22" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#EDE4D6"/>
+  <rect width="800" height="800" fill="url(#zellige)"/>
+  <path d="M188 664 L188 332 A212 212 0 0 1 612 332 L612 664 Z" fill="#F7F1E6" stroke="#7C4C22" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M204 664 L204 336 A196 196 0 0 1 596 336 L596 664 Z" fill="none" stroke="#7C4C22" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <path d="M188 664 L612 664" stroke="#7C4C22" stroke-opacity="0.35" stroke-width="3"/>
+  <g><ellipse cx="400" cy="606" rx="170" ry="18" fill="#7C4C22" opacity="0.12"/>
+    <path d="M336 372 Q336 292 400 292 Q464 292 464 372" fill="none" stroke="#5F3917" stroke-width="14" stroke-linecap="round"/>
+    <path d="M300 386 L500 386 L520 556 Q400 586 280 556 Z" fill="#8B5A2B"/>
+    <path d="M300 386 L500 386 L508 466 L292 466 Z" fill="#A76B35"/>
+    <path d="M292 466 Q400 498 508 466 L504 500 Q400 530 296 500 Z" fill="#6B421F"/>
+    <rect x="380" y="458" width="40" height="30" rx="6" fill="#C79A3B"/>
+    <rect x="392" y="466" width="16" height="14" rx="3" fill="#6B421F"/>
+    <g stroke="#E8D3B0" stroke-width="2.5" stroke-dasharray="3 7" fill="none" opacity="0.85">
+      <path d="M310 404 L490 404"/>
+      <path d="M302 480 Q400 510 498 480"/>
+    </g>
+    <path d="M330 436 q70 18 140 0" stroke="#5F3917" stroke-width="3" fill="none" opacity="0.5"/></g>
+  <g transform="translate(400 726)" fill="#7C4C22" fill-opacity="0.55">
+    <path d="M0 -10 L2.9 -2.9 L10 0 L2.9 2.9 L0 10 L-2.9 2.9 L-10 0 L-2.9 -2.9 Z"/>
+  </g>
+</svg>

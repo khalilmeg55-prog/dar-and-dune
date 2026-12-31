@@ -1,0 +1,11 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3001
+   - Network:      http://10.50.61.18:3001
+
+ ✓ Starting...
+ ✓ Ready in 1467ms
+[email:dev] to=e2e@example.com subject=Commande #HR8Z52WB confirmée — Dar & Dune
+[email:dev] to=e2e-client@example.com subject=Confirmez votre adresse e-mail — Dar & Dune
+[email:dev] to=e2e-artisan@example.com subject=Confirmez votre adresse e-mail — Dar & Dune
+[email:dev] to=e2e-artisan@example.com subject=Réinitialisation de votre mot de passe — Dar & Dune
+[email:dev] to=e2e@example.com subject=Commande #HR8Z52WB expédiée — Dar & Dune

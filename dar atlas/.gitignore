@@ -1,0 +1,27 @@
+node_modules
+.next
+out
+build
+.DS_Store
+*.pem
+npm-debug.log*
+.env
+.env.local
+.env.production
+.vercel
+*.zip
+*.tar.gz
+*.tsbuildinfo
+next-env.d.ts
+prisma/dev.db
+prisma/dev.db-journal
+public/uploads/*
+!public/uploads/.gitkeep
+server.log
+server.pid
+tunnel.log
+tunnel.pid
+.dev-emails.log
+
+# Local Netlify folder
+.netlify

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  
+  <defs>
+    <pattern id="zellige" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#B08A35" stroke-opacity="0.10" stroke-width="2">
+        <rect x="26" y="26" width="28" height="28" transform="rotate(45 40 40)"/>
+        <rect x="26" y="26" width="28" height="28"/>
+      </g>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#B08A35" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#EAE2D2"/>
+  <rect width="800" height="800" fill="url(#zellige)"/>
+  <path d="M188 664 L188 332 A212 212 0 0 1 612 332 L612 664 Z" fill="#F5EFE2" stroke="#B08A35" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M204 664 L204 336 A196 196 0 0 1 596 336 L596 664 Z" fill="none" stroke="#B08A35" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <path d="M188 664 L612 664" stroke="#B08A35" stroke-opacity="0.35" stroke-width="3"/>
+  <g><ellipse cx="400" cy="606" rx="170" ry="18" fill="#B08A35" opacity="0.12"/>
+    <line x1="400" y1="212" x2="400" y2="270" stroke="#8A6A24" stroke-width="4"/>
+    <circle cx="400" cy="208" r="9" fill="none" stroke="#8A6A24" stroke-width="4"/>
+    <path d="M344 300 L456 300 L440 270 L360 270 Z" fill="#C79A3B"/>
+    <path d="M336 300 L464 300 L464 316 L336 316 Z" fill="#D9AF55"/>
+    <path d="M336 316 L464 316 L482 520 L318 520 Z" fill="#D9AF55" stroke="#8A6A24" stroke-width="3"/>
+    <path d="M336 316 L400 316 L400 520 L318 520 Z" fill="#E8C777" opacity="0.6"/>
+    <g fill="#FFF4CE" stroke="#8A6A24" stroke-width="2">
+      <path d="M400 352 l13 19 22 2 -16 16 4 23 -23 -11 -23 11 4 -23 -16 -16 22 -2 Z"/>
+      <path d="M362 430 l9 13 15 1 -11 11 3 16 -16 -8 -16 8 3 -16 -11 -11 15 -1 Z"/>
+      <path d="M438 430 l9 13 15 1 -11 11 3 16 -16 -8 -16 8 3 -16 -11 -11 15 -1 Z"/>
+    </g>
+    <path d="M318 520 L482 520 L470 544 L330 544 Z" fill="#C79A3B"/>
+    <path d="M344 544 L352 572 L448 572 L456 544 Z" fill="#8A6A24"/>
+    <g stroke="#8A6A24" stroke-width="4" stroke-linecap="round">
+      <line x1="352" y1="572" x2="344" y2="592"/><line x1="448" y1="572" x2="456" y2="592"/>
+    </g></g>
+  <g transform="translate(400 726)" fill="#B08A35" fill-opacity="0.55">
+    <path d="M0 -10 L2.9 -2.9 L10 0 L2.9 2.9 L0 10 L-2.9 2.9 L-10 0 L-2.9 -2.9 Z"/>
+  </g>
+</svg>

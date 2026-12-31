@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  
+  <defs>
+    <pattern id="zellige" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#8E3B2C" stroke-opacity="0.10" stroke-width="2">
+        <rect x="26" y="26" width="28" height="28" transform="rotate(45 40 40)"/>
+        <rect x="26" y="26" width="28" height="28"/>
+      </g>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#8E3B2C" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#EEE2CF"/>
+  <rect width="800" height="800" fill="url(#zellige)"/>
+  <path d="M188 664 L188 332 A212 212 0 0 1 612 332 L612 664 Z" fill="#F6EEDF" stroke="#8E3B2C" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M204 664 L204 336 A196 196 0 0 1 596 336 L596 664 Z" fill="none" stroke="#8E3B2C" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <path d="M188 664 L612 664" stroke="#8E3B2C" stroke-opacity="0.35" stroke-width="3"/>
+  <g><ellipse cx="400" cy="606" rx="170" ry="18" fill="#8E3B2C" opacity="0.12"/>
+    <g transform="rotate(-2 400 440)">
+      <rect x="282" y="268" width="236" height="330" rx="8" fill="#8E3B2C"/>
+      <rect x="298" y="284" width="204" height="298" rx="4" fill="#B8503C"/>
+      <g stroke="#EBD5A9" stroke-width="3" fill="none">
+        <path d="M298 284 L502 284 M298 582 L502 582"/>
+        <path d="M400 320 l34 42 -34 42 -34 -42 Z" fill="#EBD5A9" stroke="none" opacity="0.9"/>
+        <path d="M330 430 l22 27 -22 27 -22 -27 Z" fill="#EAC37A"/>
+        <path d="M470 430 l22 27 -22 27 -22 -27 Z" fill="#EAC37A"/>
+        <path d="M400 470 l26 33 -26 33 -26 -33 Z" fill="none"/>
+        <path d="M330 340 c14 14 26 14 40 0 c14 14 26 14 40 0 c14 14 26 14 40 0" opacity="0.8"/>
+      </g>
+      <line x1="316" y1="598" x2="316" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="337" y1="598" x2="337" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="358" y1="598" x2="358" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="379" y1="598" x2="379" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="400" y1="598" x2="400" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="421" y1="598" x2="421" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="442" y1="598" x2="442" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="463" y1="598" x2="463" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/><line x1="484" y1="598" x2="484" y2="622" stroke="#8E3B2C" stroke-width="3" stroke-linecap="round"/>
+    </g></g>
+  <g transform="translate(400 726)" fill="#8E3B2C" fill-opacity="0.55">
+    <path d="M0 -10 L2.9 -2.9 L10 0 L2.9 2.9 L0 10 L-2.9 2.9 L-10 0 L-2.9 -2.9 Z"/>
+  </g>
+</svg>
